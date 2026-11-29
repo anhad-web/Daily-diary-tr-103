@@ -21,7 +21,7 @@ button.addEventListener("click", () => {
 new_box_btn.addEventListener("click", () => {
   let new_div = document.createElement("div");
   new_div.style.height = "200px";
-  new_div.style.width = "200px";
+  new_div.style.width = "201px";
   new_div.style.border = "1px solid red";
   new_div.innerText = `I am a new box`;
   body.appendChild(new_div);
